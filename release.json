@@ -4,5 +4,22 @@
   "file": "OCT.apk",
   "size": 193020
  },
- "desktop": {}
+ "desktop": {
+  "linux-appimage": {
+   "file": "OCT-Linux.AppImage",
+   "size": 125979309
+  },
+  "linux-deb": {
+   "file": "OCT-Linux.deb",
+   "size": 102076320
+  },
+  "mac-arm": {
+   "file": "OCT-Mac-Apple-chip.dmg",
+   "size": 120427319
+  },
+  "windows": {
+   "file": "OCT-Windows.exe",
+   "size": 121545083
+  }
+ }
 }

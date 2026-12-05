@@ -6,7 +6,7 @@
   const NOTE_ID = "6e69f9050c64ff6fc7018a1fe405d1da";
   const NOTE_RAW = `https://gist.githubusercontent.com/atukr1402/${NOTE_ID}/raw/oct-server.txt`;
   const NOTE_API = `https://api.github.com/gists/${NOTE_ID}`;
-  const SHARE_TEXT = "Install the OCT app (camera operators: register, messages, payments).\n" +
+  const SHARE_TEXT = "Install the OCT app (egocentric workers: register, messages, payments).\n" +
     "OCT ऐप इंस्टॉल करें (रजिस्ट्रेशन, मैनेजर से बात, पेमेंट)।\n" + PAGE;
   const $ = (s) => document.querySelector(s);
   const root = document.documentElement;
